@@ -1,12 +1,12 @@
-# 📘 Simulador de Grafos
+#  Simulador de Grafos
 
-## 📝 Descrição Geral
+##  Descrição Geral
 
 Este projeto tem como objetivo desenvolver um **simulador de grafos**, onde o usuário poderá **criar grafos** (orientados ou não, ponderados ou não) e **executar algoritmos de busca**, como **Busca em Largura (BFS)**, **Busca em Profundidade (DFS)**, entre outros.
 
 ---
 
-## 🎯 Objetivos
+##  Objetivos
 
 - Permitir a construção e visualização de grafos de forma interativa.  
 - Implementar algoritmos de busca em grafos.  
@@ -15,9 +15,9 @@ Este projeto tem como objetivo desenvolver um **simulador de grafos**, onde o us
 
 ---
 
-## ⚙️ Funcionalidades
+##  Funcionalidades
 
-### 🛠 Construção de Grafos
+### Construção de Grafos
 
 - Adição de vértices  
 - Adição de arestas (com ou sem peso)  
@@ -25,13 +25,13 @@ Este projeto tem como objetivo desenvolver um **simulador de grafos**, onde o us
 - Remoção de vértices e arestas  
 - Importação/exportação de grafos em formatos como JSON ou CSV (opcional)
 
-### 🔍 Execução de Algoritmos
+###  Execução de Algoritmos
 
 - Busca em Largura (BFS)  
 - Busca em Profundidade (DFS)  
 - *(Futuramente)* Algoritmos como Dijkstra, A*, entre outros
 
-### 🧩 Visualização
+###  Visualização
 
 - Representação gráfica dos vértices e arestas  
 - Animação da execução dos algoritmos  
@@ -40,12 +40,12 @@ Este projeto tem como objetivo desenvolver um **simulador de grafos**, onde o us
 
 ---
 
-## 🧰 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
-- **Frontend**: [React.js](https://reactjs.org/) — Para construção da interface do simulador de forma interativa e responsiva  
-- **Backend**: [C# com .NET](https://dotnet.microsoft.com/) — Para implementação da lógica dos algoritmos e gerenciamento dos dados  
-- **Banco de Dados**: [MySQL](https://www.mysql.com/) — Para armazenamento dos grafos, configurações e histórico de simulações (se necessário)  
-- **UI/UX Design**: [Figma](https://www.figma.com/) — Para o protótipo visual e desenho da experiência do usuário  
+- **Frontend**: [React.js](https://reactjs.org/)  
+- **Backend**: [C# com .NET](https://dotnet.microsoft.com/)  
+- **Banco de Dados**: [MySQL](https://www.mysql.com/)
+- **UI/UX Design**: [Figma](https://www.figma.com/)
 - **Estrutura de Dados**: Listas de adjacência, Matrizes de adjacência — Para representação e manipulação eficiente dos grafos
 
 ---
